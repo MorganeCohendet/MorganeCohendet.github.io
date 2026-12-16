@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projet — Morgane Cohendet</title>
+  <meta name="description" content="Projet de Morgane Cohendet, directrice artistique.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-project">
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="mono" viewBox="0 0 132 64">
+      <g fill="none" stroke="currentColor" stroke-width="13" stroke-linecap="round">
+        <path d="M9 56V27a14.5 14.5 0 0 1 29 0v29M38 27a14.5 14.5 0 0 1 29 0v29"/>
+        <path d="M110 19.5A18 18 0 1 0 110 50.5"/>
+      </g>
+      <circle cx="123" cy="56" r="7" fill="currentColor"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <a href="index.html" class="brand" aria-label="Accueil">
+      <svg class="brand__mono"><use href="#mono"/></svg>
+      <span class="brand__name">Morgane Cohendet</span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html#projets">Projets</a>
+      <a href="index.html#disciplines">Disciplines</a>
+      <a href="index.html#parcours">Parcours</a>
+      <a href="#contact" class="nav__cta">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Le contenu est généré depuis js/projects.js (voir js/project.js) -->
+  <main id="top" class="project" data-project>
+
+    <section class="p-hero wrap">
+      <div class="p-hero__bar">
+        <a class="p-back" href="index.html#projets"><span>←</span> Tous les projets</a>
+        <p class="eyebrow" data-p-count></p>
+      </div>
+      <h1 class="p-title" data-p-title></h1>
+      <dl class="p-meta" data-p-meta></dl>
+    </section>
+
+    <figure class="p-cover wrap"><img data-p-cover alt=""></figure>
+
+    <section class="p-intro wrap">
+      <p class="p-summary reveal" data-p-summary></p>
+      <div class="p-cols">
+        <div class="reveal">
+          <h2 class="p-label">Le contexte</h2>
+          <p data-p-brief></p>
+        </div>
+        <div class="reveal">
+          <h2 class="p-label">La réponse</h2>
+          <p data-p-answer></p>
+        </div>
+        <div class="reveal">
+          <h2 class="p-label">Livrables</h2>
+          <ul class="pills pills--sm" data-p-deliverables></ul>
+          <h2 class="p-label p-label--gap" data-p-colors-label>Palette</h2>
+          <ul class="swatches" data-p-colors></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="p-gallery wrap" aria-label="Galerie du projet" data-p-gallery></section>
+
+    <a class="p-next" href="#" data-p-next>
+      <span class="p-next__inner wrap">
+        <span class="eyebrow">Projet suivant</span>
+        <span class="p-next__title" data-p-next-title></span>
+        <span class="p-next__media"><img data-p-next-img alt=""></span>
+        <span class="p-next__arrow">→</span>
+      </span>
+    </a>
+
+    <section id="contact" class="contact contact--compact" aria-labelledby="contact-title">
+      <div class="contact__inner">
+        <svg class="contact__mono" aria-hidden="true"><use href="#mono"/></svg>
+        <p class="eyebrow eyebrow--light">Contact</p>
+        <h2 id="contact-title" class="contact__title">Un projet <em>étonnant</em> en tête&nbsp;?</h2>
+        <div class="contact__actions">
+          <a class="btn btn--accent" href="mailto:morganecohendet@gmail.com">morganecohendet@gmail.com</a>
+          <!-- TODO : remplacer par l'URL LinkedIn de Morgane -->
+          <a class="btn btn--ghost" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+      </div>
+      <footer class="site-footer">
+        <span>© <span data-year></span> Morgane Cohendet</span>
+        <a href="#top">Haut de page ↑</a>
+      </footer>
+    </section>
+  </main>
+
+  <script src="js/projects.js"></script>
+  <script src="js/project.js"></script>
+</body>
+</html>
