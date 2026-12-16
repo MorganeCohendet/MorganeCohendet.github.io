@@ -18,7 +18,7 @@
   t.textContent = p.title;
   // réduit la taille des titres longs pour qu'un mot ne soit jamais coupé
   const longest = Math.max(...p.title.split(" ").map(w => w.length));
-  t.style.setProperty("--fit", Math.min(1, 8.5 / longest));
+  t.style.setProperty("--fit", Math.min(1, 7 / longest));
   const meta = [
     ["Disciplines", p.disciplines.map(k => D[k].label).join(", ")],
     p.context && ["Contexte", p.context],
